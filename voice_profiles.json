@@ -1,0 +1,10 @@
+{
+    "Maahir Deep": {
+        "name": "Maahir Deep",
+        "reference_audio": "C:\\Users\\YASHIK\\Downloads\\VoiceCraft_AI_Windows\\VoiceCraft_AI\\elevenlabs_reference.wav",
+        "exaggeration": 0.65,
+        "cfg_weight": 0.3,
+        "temperature": 0.65,
+        "reference_is_hindi": true
+    }
+}

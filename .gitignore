@@ -1,0 +1,8 @@
+.venv/
+model/
+outputs/
+generated_audio/
+__pycache__/
+*.pyc
+elevenlabs_reference.wav
+reference_voice.wav
