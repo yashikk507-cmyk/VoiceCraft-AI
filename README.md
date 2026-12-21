@@ -12,7 +12,7 @@ Free, fully local Hindi + English text-to-speech with expressive emotion tags an
 
 ## Demo
 
-Listen to `samples/demo-hindi-expressive.wav` — Hindi narration generated locally on CPU.
+Listen to `samples/Best generated audio.wav` — Hindi narration generated locally on CPU.
 
 ## Setup
 
